@@ -1,0 +1,38 @@
+# Light Control Program (Merged)
+
+light1 = "OFF"
+light2 = "OFF"
+
+print("Initial Status:")
+print("Light 1:", light1)
+print("Light 2:", light2)
+
+choice = input("Enter ON or OFF for Light 1: ")
+
+if choice == "ON":
+    light1 = "ON"
+elif choice == "OFF":
+    light1 = "OFF"
+else:
+    print("Invalid input")
+
+choice = input("Enter ON or OFF for Light 2: ")
+
+if choice == "ON":
+    light2 = "ON"
+elif choice == "OFF":
+    light2 = "OFF"
+else:
+    print("Invalid input")
+
+print("\nFinal Status:")
+print("💡 Light 1:", light1)
+print("💡 Light 2:", light2)
+
+# Switch logic
+switch = 1   # change to 0 to turn OFF
+
+if switch == 1:
+    print("\nMain Switch: 💡 Lights are ON")
+else:
+    print("\nMain Switch: ❌ Lights are OFF")
